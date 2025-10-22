@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: "Georgia", "Times New Roman", serif;
+  background-color: #fdf9f6;
+  color: #2b1d1d;
+  line-height: 1.6;
+}
+
+/* Заголовок и навигация */
+header {
+  background-color: #5e0b15; /* глубокий винный оттенок */
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 15px 0 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  color: #fdf9f6;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffb6b6;
+}
+
+/* Основной контент */
+main {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Секции */
+section {
+  margin-bottom: 60px;
+}
+
+section h2 {
+  color: #5e0b15;
+  border-bottom: 2px solid #b86b77;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+}
+
+/* "О нас" */
+#about p {
+  font-size: 1.1rem;
+}
+
+/* Меню */
+#menu article {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+#menu article:hover {
+  transform: scale(1.02);
+}
+
+#menu img {
+  width: 180px;
+  height: 120px;
+  object-fit: cover;
+}
+
+#menu div {
+  padding: 15px;
+}
+
+#menu h3 {
+  margin-top: 0;
+  color: #5e0b15;
+}
+
+/* Контакты */
+#contacts a {
+  color: #5e0b15;
+  text-decoration: none;
+}
+
+#contacts a:hover {
+  text-decoration: underline;
+}
+
+/* Подвал */
+footer {
+  background-color: #5e0b15;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9rem;
+}
